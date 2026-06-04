@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "CLW0001",
+      "name": "Rajesh Kumar (Principal CPO)",
+      "designation": "Principal Chief Personnel Officer",
+      "role": "SUPER_ADMIN",
+      "department": "CLW Headquarters",
+      "email": "pcpo@clw.railnet.gov.in",
+      "mobile": "9472190001",
+      "status": "Active",
+      "password": "admin123",
+      "createdAt": "2026-06-04T09:40:28.368Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEPT01",
+      "name": "Environment & Housekeeping",
+      "code": "ENHM",
+      "headName": "S. K. Sengupta",
+      "contactMobile": "9472190003",
+      "totalJurisdictions": 12,
+      "enabled": true
+    },
+    {
+      "id": "DEPT02",
+      "name": "Electrical Maintenance",
+      "code": "ELECTRICAL",
+      "headName": "Amit Sharma",
+      "contactMobile": "9472190002",
+      "totalJurisdictions": 18,
+      "enabled": true
+    },
+    {
+      "id": "DEPT03",
+      "name": "Civil Maintenance",
+      "code": "CIVIL",
+      "headName": "Vikram Dutt",
+      "contactMobile": "9472190004",
+      "totalJurisdictions": 14,
+      "enabled": true
+    },
+    {
+      "id": "DEPT04",
+      "name": "Medical Maintenance",
+      "code": "MEDICAL",
+      "headName": "Dr. S. Biswas",
+      "contactMobile": "9472190005",
+      "totalJurisdictions": 6,
+      "enabled": true
+    },
+    {
+      "id": "DEPT05",
+      "name": "RPF SECURITY",
+      "code": "SECURITY",
+      "headName": "Sanjiv Misra",
+      "contactMobile": "9472190006",
+      "totalJurisdictions": 22,
+      "enabled": true
+    }
+  ],
+  "supervisors": [],
+  "complaints": [],
+  "routingHistory": [],
+  "closureComments": [],
+  "otp_verifications": [],
+  "notifications": [],
+  "audit_logs": [
+    {
+      "id": "AUD-1780566054405-544",
+      "userId": "CLW0001",
+      "userName": "Rajesh Kumar (Principal CPO)",
+      "userRole": "SUPER_ADMIN",
+      "action": "USER_LOGIN",
+      "details": "Logged in to dashboard via browser",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-06-04T09:40:54.405Z"
+    },
+    {
+      "id": "AUD-1780566044049-426",
+      "userId": "CLW0001",
+      "userName": "Rajesh Kumar (Principal CPO)",
+      "userRole": "SUPER_ADMIN",
+      "action": "USER_LOGIN",
+      "details": "Logged in to dashboard via browser",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-06-04T09:40:44.049Z"
+    },
+    {
+      "id": "AUDIT01",
+      "userId": "SYSTEM",
+      "userName": "System Initializer",
+      "userRole": "SUPER_ADMIN",
+      "action": "DATABASE_SETUP",
+      "details": "CLW EnHM enterprise DB initialized with only the Root Super Administrator active.",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-06-04T09:40:28.368Z"
+    }
+  ],
+  "master_employees": [
+    {
+      "id": "CLW0001",
+      "hrmsId": "HQ0001",
+      "name": "Rajesh Kumar (Principal CPO)",
+      "gender": "Male",
+      "dob": "1975-01-01",
+      "officerType": "Officer",
+      "department": "CLW Headquarters",
+      "designation": "Principal Chief Personnel Officer",
+      "role": "SUPER_ADMIN",
+      "mobile": "9472190001",
+      "email": "pcpo@clw.railnet.gov.in",
+      "officeShopNumber": "HQ-CPO",
+      "profilePhotoUrl": "",
+      "password": "admin123",
+      "status": "Active"
+    }
+  ]
+}

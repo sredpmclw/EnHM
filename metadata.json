@@ -1,0 +1,6 @@
+{
+  "name": "Environment & Housekeeping Management",
+  "description": "Enterprise-grade Geo-Tagged Complaint Management System for Environment & Housekeeping Management",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
